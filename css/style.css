@@ -1,0 +1,1282 @@
+/* Start Variables */
+:root {
+    --main-color: #5380EA;
+    --red-color: #E54A2A;
+    --p-color: #767676;
+    --header-font: "Nunito", sans-serif;
+    --p-font: Arial;
+    --roboto-font: "Roboto", sans-serif;
+    --p-font-size: 14px;
+    --header-font-size: 25px;
+    --button-font-size: 14px;
+}
+/* End Variables */
+li{
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+body {
+    font-family: var(--header-font);
+}
+* {
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+}
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: auto;
+}
+
+/* Start Landing Page */
+.landing-page {
+    position: relative;
+    background-image: url(../imgs/landing-3.webp);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    background-color: #5380ea1a;
+}
+.landing-page::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    background-color: #000000;
+}
+.landing-page .container .header-area {
+    padding: 15px;
+}
+.landing-page .container .header-area .links {
+    padding: 0;
+    gap: 60px;
+}
+.landing-page .container .header-area .toggle-menu {
+    border: none;
+    position: relative;
+    width: 40px;
+    background: none;
+    margin-top: 10px;
+    cursor: pointer;
+    display: none;
+}
+.landing-page .container .header-area .toggle-menu span {
+    background-color: var(--main-color);
+    display: block;
+    height: 4px;
+    margin-bottom: 4px;
+}
+.landing-page .header-area .contact-link .contacts {
+    padding: 8px 15px;
+    border: 1px solid transparent;
+    border-radius: 25px;
+}
+.landing-page .header-area .links a:hover {
+    color: var(--main-color);
+}
+.landing-page .header-area .contact-link button:hover {
+    background-color: black;
+}
+.landing-page .introduction-text .content {
+    flex-direction: column;
+}
+.landing-page .introduction-text .content > img {
+    top: 50%;
+    transform: translateY(-50%);
+}
+.landing-page .content .text h2 {
+    font-size: 65px;
+    width: 87%;
+}
+.landing-page .content .text p {
+    top: 100px;
+    line-height: 1.6;
+}
+.landing-page .content .start-button {
+    bottom: 20%;
+}
+.landing-page .content .start-button button {
+    padding: 12px 20px;
+    border: 1px solid;
+    border-radius: 6px;
+}
+.landing-page .content .start-button button:hover {
+    background-color: var(--main-color);
+}
+.landing-page .content .mouse-icon img {
+    position: absolute;
+    bottom: 50px;
+}
+/* End Landing Page */
+
+/* Start About Us Section */
+.about-us {
+    padding: 40px 0;
+}
+.about-us .top-content h2 {
+    font-size: 25px;
+    margin: 20px auto;
+}
+.about-us .top-content p {
+    margin: auto;
+}
+.about-us .bottom-content {
+    margin-top: 25px;
+}
+.about-us .bottom-content .left p {
+    text-align: left;
+    line-height: 1.6;
+}
+.about-us .bottom-content .left .show-more,
+.about-us .bottom-content .left .show-less {
+    position: absolute;
+    background-color: black;
+    color: white;
+    padding: 6px 15px;
+    font-size: 12px;
+    border-radius: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 75px;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+.about-us .bottom-content .left .show-less {
+    left: 45px;
+    bottom: -16px;
+}
+.about-us .bottom-content .left .show-more:hover,
+.about-us .bottom-content .left .show-less:hover {
+    background-color: var(--main-color);
+}
+.about-us .bottom-content .left p > span {
+    color: #cccccc80;
+}
+.about-us .bottom-content .left p > span.active {
+    color: var(--p-color);
+}
+/* End About Us Section */
+
+/* Start Information Section */
+.information {
+    padding: 40px 0;
+}
+.information .container .infos {
+    justify-content: space-between;
+}
+.information .infos .box {
+    flex-direction: column;
+}
+/* End Information Section */
+
+/* Start Our Services Section */
+.our-services {
+    padding: 40px 0;
+    background-color: #EBF0FF;
+}
+.our-services .container .services .left,
+.our-services .container .services .right {
+    flex: 1;
+}
+.our-services .container .services .left h2 {
+    line-height: 1.3;
+}
+.our-services .services .right {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+.our-services .services .right .box {
+    border: 1px solid #ccc;
+    padding: 30px 12px;
+    border-radius: 4px;
+    border-top: 0;
+    box-shadow: 2px 3px 3px 0px #00000042;
+}
+.our-services .services .right .box::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 8px;
+    background-color: var(--main-color);
+    top: 0;
+    left: -1px;
+    border-top-right-radius: 4px;
+    border-top-left-radius: 4px;
+    border: 1px solid transparent;
+}
+.our-services .services .right .box::after {
+    content: "\f064";
+    position: absolute;
+    font-family: "Font Awesome 7 Free";
+    font-weight: 900;
+    right: 20px;
+    bottom: 15px;
+    border: 1px solid;
+    padding: 8px 11px;
+    cursor: pointer;
+    color: white;
+    background-color: var(--main-color);
+    border-radius: 4px;
+    transition: 0.3s;
+}
+.our-services .services .right .box:hover::after {
+    scale: 1.1;
+}
+.our-services .services .right .box:hover,
+.our-services .services .right .box.active {
+    background-color: black;
+    color: white;
+}
+.our-services .circle-design {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: red;
+    left: 50px;
+    bottom: 115px;
+}
+.our-services .circle-design:nth-child(2) {
+    background-color: blue;
+    left: 40%;
+    top: 25px;
+    width: 10px;
+    height: 10px;
+}
+.our-services .circle-design:nth-child(3) {
+    background-color: #14C03A;
+    left: 95%;
+    bottom: 50px;
+}
+/* End Our Services Section */
+
+/* Start Why Choose Us Section */
+.why-choose-us {
+    padding: 40px 0;
+    background-image: url(../imgs/landing-3.webp);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.why-choose-us .why-us h4,
+.why-choose-us .why-us h2 {
+    font-weight: 800;
+}
+.why-choose-us .why-us h2 {
+    margin: 12px auto 0;
+}
+.why-choose-us .why-us p {
+    line-height: 1.4;
+}
+.why-choose-us .bottom {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+.why-choose-us .bottom .box:last-child {
+    grid-column: 2;
+}
+.why-choose-us .bottom .box h3 {
+    margin: 8px auto 10px;
+}
+.why-choose-us .bottom .box p {
+    text-align: left;
+    line-height: 1.8;
+}
+.why-choose-us .bottom .box {
+    border: 1px solid #eee;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 2px 1px 4px -1px var(--main-color);
+    height: 100%;
+}
+.why-choose-us .bottom .box:hover {
+    box-shadow: -2px -1px 4px -1px var(--main-color);
+}
+/* End Why Choose Us Section */
+
+/* Start Our Portfolio Section */
+.portfolio {
+    padding: 40px 0;
+    border-top: 1px solid var(--main-color);
+    border-bottom: 1px solid var(--main-color);
+}
+.portfolio .content {
+    align-items: flex-start;
+    margin-top: 60px;
+}
+.portfolio h2::after {
+    width: 100%;
+    height: 4px;
+    background-color: var(--main-color);
+    left: 0;
+    bottom: -15px;
+}
+.portfolio h2::before {
+    width: 20px;
+    height: 20px;
+    border: 4px solid var(--main-color);
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -27px;
+    border-radius: 50%;
+    background-color: white;
+    z-index: 1;
+}
+.portfolio h2::after,
+.portfolio h2::before {
+    content: "";
+    position: absolute;
+}
+.portfolio .content .fillter-choice {
+    flex: 1;
+}
+.portfolio .content .images-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    flex: 3;
+    border-radius: 4px;
+    background-color: #f5f5f5;
+}
+.portfolio .content .fillter-choice h3::after {
+    content: "\f178";
+    position: absolute;
+    font-family: "Font Awesome 7 Free";
+    margin-left: 20px;
+    font-size: 22px;
+    color: var(--main-color);
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: default;
+    pointer-events: none;
+    opacity: 0;
+    transition: 0.3s;
+}
+.portfolio .content .fillter-choice h3.active, 
+.portfolio .content .fillter-choice h3:hover {
+    color: var(--main-color);
+}
+.portfolio .content .fillter-choice h3.active::after{
+    opacity: 1;
+}
+.portfolio .content .images-box img:hover {
+    scale: 1.03;
+}
+.portfolio .content .images-box img {
+    max-width: 100%;
+    height: 100%;
+    border: 1px solid var(--main-color);
+    border-radius: 4px;
+}
+.portfolio .content .images-box img.hide {
+    display: none;
+}
+.popup-overlay {
+    position: fixed;
+    background-color: rgba(0, 0, 0, .7);
+    backdrop-filter: blur(8px);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1000;
+}
+.popup-box {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #131313;
+    border: 1px solid var(--main-color);
+    padding: 20px;
+    z-index: 1001;
+    border-radius: 24px;
+}
+.popup-box h2 {
+    color: var(--main-color);
+    margin: 0;
+}
+.popup-box h3 {
+    color: white;
+    margin: 8px 0 15px;
+    border-bottom: 1px solid;
+    padding-bottom: 10px;
+    border-color: #cccccc59;
+}
+.popup-box .image-box {
+    border-bottom: 1px solid #cccccc59;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+.popup-box img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+.popup-box i {
+    color: white;
+    float: right;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    position: relative;
+}
+.popup-box i:hover,
+.popup-box i.active {
+    color: red;
+}
+.popup-box i::after {
+    content: "Like";
+    position: absolute;
+    font-size: 15px;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--main-color);
+    color: white;
+    padding: 6px 13px;
+    font-family: var(--header-font);
+    border-radius: 8px;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s ease-in-out;
+}
+.popup-box i:hover::after {
+    opacity: 1;
+}
+.popup-box .close-btn {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    background-color: rgb(255 255 255 / 15%);
+    color: #ffff;
+    padding: 20px;
+    display: grid;
+    place-content: center;
+    transition: 0.3s ease-in;
+}
+.popup-box .close-btn:hover {
+    background-color: var(--main-color);
+}
+/* End Our Portfolio Section */
+
+/* Start Our Testimonials Section */
+.testimonials {
+    background-image: url(../imgs/landing-3.webp);
+    background-size: cover;
+    background-position: center center;
+    padding: 100px 0;
+}
+.testimonials .container h2 {
+    margin: auto auto 50px;
+}
+.testimonials .container h2::before {
+    left: -20px;
+    rotate: -30deg;
+    border-radius: 50%;
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+    border-right: 0;
+}
+.testimonials .container h2::after {
+    right: -20px;
+    rotate: 30deg;
+    border-radius: 50%;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-right: 0;
+}
+.testimonials .container h2::after,
+.testimonials .container h2::before {
+    content: "";
+    position: absolute;
+    height: 100%;
+    background-color: var(--main-color);
+    bottom: 0;
+    width: 8px;
+    transition: 0.3s ease-in-out;
+}
+.testimonials .container h2:hover::after {
+    rotate: -30deg;
+}
+.testimonials .container h2:hover::before {
+    rotate: 30deg;
+}
+.testimonials .container h2:hover {
+    color: var(--main-color);
+}
+.testimonials .test-box .box {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #ffffff4d;
+    outline: 2px solid white;
+}
+.testimonials .test-box .box:hover {
+    scale: 1.02;
+    background-color: #f3f3f3b3;
+}
+.testimonials .test-box .box img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid var(--main-color);
+}
+.testimonials .test-box .box p {
+    line-height: 1.5;
+    margin: 0 50px;
+}
+/* End Our Testimonials Section */
+
+/* Start Contact Us Section */
+.contact-us {
+    padding: 100px 0;
+    background-color: #5380ea4d;
+}
+.contact-us .contact-frame .img-frame,
+.contact-us .contact-frame .contact-form {
+    flex: 2;
+}
+.contact-us .contact-frame .contact-form {
+    padding: 20px 20px 30px;
+    border-radius: 7px;
+}
+.contact-us .contact-frame .contact-form p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+.contact-us .contact-form .address {
+    margin-top: 30px;
+}
+.contact-us .contact-form .address form {
+    flex-direction: column;
+}
+.contact-us .contact-form .address form label {
+    margin-bottom: 8px;
+}
+.contact-us .contact-form .address form input,
+.contact-us .contact-form .address form textarea {
+    margin-bottom: 12px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.contact-us .contact-form .address form textarea {
+    min-height: 120px;
+    resize: none;
+    font-family: cursive, sans-serif;
+}
+.contact-us .contact-form .address form input:focus,
+.contact-us .contact-form .address form textarea:focus {
+    outline: none;
+    border-color: var(--main-color);
+}
+.contact-us .contact-form .address form input:focus::placeholder,
+.contact-us .contact-form .address form textarea:focus::placeholder {
+    opacity: 0;
+    transition: 0.3s ease-in;
+}
+.contact-us .contact-frame .sub-btn input {
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 8px 14px 0px #3b3b6d52;
+}
+.contact-us .contact-frame .sub-btn input:hover {
+    background-color: black;
+    scale: 1.1;
+}
+/* End Contact Us Section */
+
+/* Start Footer Section */
+footer {
+    background: #5380ea4d;
+    padding: 20px 0;
+    border-top: 1px solid;
+}
+footer h2 {
+    font-size: 14px;
+    text-align: center;
+    font-weight: normal;
+    margin: 0;
+    color: var(--p-color);
+}
+/* End Footer Section */
+
+/* Start Responsive */
+
+/* ******** Start Grid System ******** */
+@media(min-width: 576px) { /* Small Devices => Landscape Phones */
+    .container {
+        max-width: 540px;
+    }
+}
+@media (min-width: 768px) { /* Medium Screens => Tablets */
+    .container {
+        max-width: 720px;
+    }
+}
+@media (min-width: 992px) { /* Desktops */
+    .container {
+        max-width: 960px;
+    }
+}
+@media (min-width: 1200px) { /* Large Screens */
+    .container {
+        max-width: 1140px;
+    }
+}
+/* ******** End Grid System ******** */
+
+/* Landing Page */
+@media (max-width: 992px) {
+    .landing-page .container .header-area .links {
+        gap: 20px;
+    }
+}
+@media (max-width: 768px) {
+    .landing-page .container .header-area {
+        padding: 6px;
+    }
+    .landing-page .container .header-area .toggle-menu {
+        display: inline-block;
+    }
+    .landing-page .container .header-area .links {
+        display: none;
+    }
+    .landing-page .container .header-area .contact-link {
+        display: none;
+    }
+    .landing-page .container .header-area .links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        left: 0;
+        background-color: white;
+        width: 100%;
+        padding: 25px;
+        top: 65px;
+        border-bottom: 1px solid #0000002b;
+        z-index: 1000;
+    }
+    .landing-page .container .header-area .links li a {
+        font-size: 0.94rem;
+    }
+    .landing-page .container .header-area .links li:not(:last-of-type)::after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 1px;
+        background-color: #dddddd78;
+        left: 0;
+        bottom: -10px;
+    }
+    .landing-page .container .header-area .links li a::before {
+        content: "";
+        position: absolute;
+        width: 15px;
+        height: 3px;
+        background: var(--main-color);
+        top: 50%;
+        transform: translateY(-50%);
+        left: 0;
+        opacity: 0;
+        transition: 0.3s;
+    }
+    .landing-page .container .header-area .links li a:hover {
+        padding-left: 20px;
+    }
+    .landing-page .container .header-area .links li a:hover::before {
+        opacity: 1;
+    }
+}
+@media (max-width: 992px) {
+    .landing-page .introduction-text .content > img:last-of-type {
+        width: calc(100% - 25px);
+    }
+}
+@media (max-width: 576px) {
+    .landing-page .introduction-text .content > img:first-of-type {
+        opacity: 0.2;
+    }
+    .landing-page .content .text h2 {
+        font-size: 40px;
+    }
+    .landing-page .content .text p {
+        top: 35px;
+    }
+}
+@media (max-width: 405px) {
+    .landing-page .introduction-text .content > img:first-of-type {
+        width: 100%;
+    }
+    .landing-page .content .text h2 {
+        font-size: 27px;
+    }
+    .landing-page .content .text p {
+        width: calc(100% - 25px);
+    }
+}
+/* About Us Section */
+@media (max-width: 992px) {
+    .about-us .bottom-content {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .about-us .top-content h2 {
+        text-align: left;
+        font-size: 22px;
+    }
+    .about-us .top-content p {
+        text-align: left;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .about-us .bottom-content .left p {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 25px;
+    }
+    .about-us .bottom-content .right img {
+        width: 100%;
+    }
+}
+@media (max-width: 576px) {
+    .about-us .top-content h4 {
+        font-size: 20px;
+    }
+    .about-us .top-content h2 {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+}
+/* Start Informations */
+
+@media (max-width: 576px) {
+    .information .container .infos {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .information .infos .box {
+        position: relative;
+        width: 100%;
+    }
+    .information .infos .box:not(:last-of-type)::after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 1px;
+        background: #ccc;
+        bottom: -10px;
+    } 
+}
+/* Our Services Section */
+@media (max-width: 768px) {
+    .our-services .services {
+        flex-direction: column;
+    }
+    .our-services .container .services .right {
+        z-index: 1;
+    }
+}
+@media (max-width: 576px) {
+    .our-services .container .services .left h2 {
+        font-size: 20px;
+    }
+    .our-services .services .right .box {
+        text-align: center;
+    }
+    .our-services .services .right .box h4 {
+        margin-bottom: 35px;
+        line-height: 1.4;
+    }
+    .our-services .services .right .box::after {
+        left: 50%;
+        transform: translateX(-50%);
+        right: unset;
+    }
+}
+/* Why Choose Us */
+@media (max-width: 768px) {
+    .why-choose-us .bottom .box:last-child {
+        grid-column: unset;
+    }
+}
+@media (max-width: 576px) {
+    .why-choose-us .why-us h2 {
+        font-size: 20px;
+    }
+    .why-choose-us .why-us p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+}
+/* Our Portfolio */
+@media (max-width: 992px) {
+    .portfolio .content {
+        flex-direction: column;
+    }
+    .popup-box {
+        width: calc(100% - 40px);
+    }
+}
+@media (max-width: 768px) {
+    .portfolio .content .images-box {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+@media (max-width: 576px) {
+    .portfolio .content .images-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 400px) {
+    .portfolio .content .images-box {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+@media (max-width: 600px) {
+    .popup-box .close-btn {
+        top: 10px;
+        right: 10px;
+    }
+    .popup-box h2 {
+        font-size: 20px;
+    }
+    .popup-box h3 {
+        font-size: 14px;
+    }
+}
+/* Testimonials */
+@media (max-width: 992px) {
+    .testimonials .test-box .box p {
+        margin: 10px 0 0;
+    }
+}
+@media (max-width: 767px) {
+    .testimonials .test-box {
+        flex-direction: column;
+    }
+}
+/* Contacts */
+@media (max-width: 1200px) {
+    .contact-us .contact-frame {
+        flex-direction: column-reverse;
+    }
+    .contact-us .contact-frame .img-frame img {
+        width: 100%;
+    }
+}
+@media (max-width: 400px) {
+    .contact-us .contact-frame .contact-form h2 {
+        font-size: 20px;
+    }
+}
+/* End Responsive */
+
+
+/* All Out Of Scope  */
+
+/* Start Settings Page */
+.settings-box {
+    width: 265px;
+    min-height: 100vh;
+    top: 0;
+    left: -265px;
+    background-color: #fff;
+    z-index: 1000;
+    border: 1px solid #ddd;
+}
+.toggle-settings {
+    right: -37px;
+    top: 25%;
+    border: 1px solid #ddd;
+    border-left: 0;
+}
+.toggle-settings:hover {
+    background-color: var(--main-color);
+    color: white;
+}
+.settings-box.active {
+    left: 0;
+}
+/* *** Start Colors Option*** */
+.settings-box .settings-container .option-box {
+    padding: 20px 12px;
+    background-color: #eee;
+    margin: 12px;
+    border-radius: 4px;
+}
+.settings-box .settings-container .option-box p {
+    margin: 5px auto 15px;
+}
+.settings-box .settings-container .option-box ul {
+    justify-content: center;
+}
+.settings-box .settings-container .option-box ul li {
+    width: 26px;
+    height: 26px;
+    opacity: 0.5;
+    border: 2px solid white;
+}
+.settings-box .settings-container .option-box ul li.active {
+    opacity: 1;
+    outline: 2px solid var(--main-color);
+}
+.settings-box .settings-container .option-box ul li:first-child {
+    background-color: #5380EA;
+}
+.settings-box .settings-container .option-box ul li:nth-child(2) {
+    background-color: #04724D;
+}
+.settings-box .settings-container .option-box ul li:nth-child(3) {
+    background-color: #ff6545;
+}
+.settings-box .settings-container .option-box ul li:nth-child(4) {
+    background-color: #d46fff;
+}
+.settings-box .settings-container .option-box ul li:nth-child(5) {
+    background-color: #ff3bb5;
+}
+.settings-box .settings-container .option-box ul li:nth-child(6) {
+    background-color: #ff8328;
+}
+.settings-box .settings-container .option-box ul {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 18px;
+}
+.settings-box .option-box .default-btn {
+    padding: 6px 13px;
+    border-radius: 30px;
+    background-color: #f8f8f8;
+    position: relative;
+    z-index: 1;
+    border: 0;
+}
+.settings-box .option-box .def-btn {
+    margin-top: 17px;
+    width: fit-content;
+    position: relative;
+}
+.settings-box .option-box .def-btn::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 33px;
+    background: conic-gradient(from var(--angle),var(--main-color) 0deg,transparent 90deg,var(--main-color) 180deg,transparent 270deg,var(--main-color) 360deg);
+    animation: glowing-border 3.5s linear infinite;
+}
+.settings-box .option-box .def-btn:hover::after {
+    background: conic-gradient(from var(--angle), var(--main-color) 0deg, transparent 130deg, var(--main-color) 220deg, transparent 180deg, var(--main-color) 144deg);
+}
+/* *** End Colors Option*** */
+
+/* ***Start Web Icons Option */
+.settings-box .option-box .web-icons {
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 15px;
+}
+.settings-box .option-box .web-icons img {
+    width: 45px;
+    padding: 3px;
+    border-radius: 4px;
+    opacity: 0.4;
+}
+.settings-box .option-box .web-icons img:hover {
+    scale: 1.1;
+}
+.settings-box .option-box .web-icons img.active {
+    opacity: 1;
+}
+/* ***End Web Icons Option */
+
+/* *** Start Web Theme */
+.option-box fieldset {
+    border: none;
+}
+.option-box legend {
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+.option-box label {
+    border: 1px solid #aeabab;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    gap: 6px;
+    padding: 8px;
+    border-radius: 8px;
+}
+.option-box label input {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    margin-left: 10px;
+}
+.option-box label input::before {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border: 2px solid;
+    left: 7px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-radius: 50%;
+    cursor: pointer;
+    border: 2px solid #767676d1;
+}
+.option-box label input:checked:before {
+    background-color: var(--main-color);
+    outline: 2px solid var(--main-color);
+    border: 1px solid white;
+}
+.option-box label:hover {
+    border-color: var(--main-color);
+}
+.option-box label.active {
+    border-color: var(--main-color);
+}
+/* العناصر داخل label لن تتفاعل مع النقرات */
+.appearance-modes label input {
+    pointer-events: none;
+}
+
+.appearance-modes label svg,
+.appearance-modes label i,
+.appearance-modes label * {
+    pointer-events: none;
+}
+
+body.dark .landing-page {
+    background-image: url(../imgs/Frame\ 81.png);
+    background-color: #20003B;
+}
+body.dark .landing-page::after {
+    background-color: #3f3f3f;
+}
+body.dark .landing-page .header-area .logo img,
+body.dark .landing-page .content .mouse-icon img {
+    filter: invert(1);
+}
+body.dark .landing-page .header-area .links li a {
+    color: white;
+}
+body.dark .landing-page .header-area .links li a:hover {
+    color: var(--main-color);
+}
+body.dark .landing-page .introduction-text .text h2 {
+    color: white;
+}
+body.dark .landing-page .introduction-text .text p {
+    color: #aeb8c7;
+}
+body.dark .landing-page .introduction-text button {
+    background-color: var(--main-color);
+    border-color: transparent;
+}
+body.dark .landing-page .introduction-text button:hover {
+    background-color: black;
+    border-color: #ffffff29;
+}
+body.dark .settings-box {
+    background-color: #171e2c;
+    border-color: #282d3c;
+}
+body.dark .settings-box .settings-container .option-box {
+    background: #273044c4;
+}
+body.dark .settings-box .settings-container .option-box h2,
+body.dark .settings-box .settings-container .option-box legend {
+    color: white;
+}
+body.dark .settings-box .settings-container .option-box p {
+    color: #aeb8c7;
+}
+body.dark .option-box label input::before {
+    border-color: #ffffffb5;
+}
+body.dark .option-box label {
+    color: white;
+}
+@media (max-width: 768px) {
+    body.dark .landing-page .container .header-area .links.open {
+        background-color: #171e2c;
+    }
+}
+body.dark .about-us {
+    background-color: #0F172A;
+}
+body.dark .about-us .top-content h2 {
+    color: white;
+}
+body.dark .about-us .top-content h2 span {
+    color: #FFA700;
+}
+body.dark .about-us .top-content p,
+body.dark .about-us .bottom-content .left p,
+body.dark .about-us .bottom-content .left p > span.active  {
+    color: #aeb8c7;
+}
+body.dark .information {
+    background-color: #0F172A;
+}
+body.dark .information .infos .box h4 {
+    color: white;
+}
+body.dark .information .infos .box span {
+    color: #aeb8c7;
+}
+body.dark .our-services {
+    background-color: #121212;
+}
+body.dark .our-services .container .services .left h2 {
+    color: white;
+}
+body.dark .our-services .container .services .left h2 span {
+    color: #FFA700;
+}
+body.dark .our-services .services .right .box:hover, 
+.our-services .services .right .box.active {
+    background-color: #0f172a;
+}
+body.dark .our-services .services .right .box,
+body.dark .our-services .services .right .box::after {
+    border-color: transparent;
+    background-color: #273044c4;
+}
+body.dark .our-services .services .right .box i,
+body.dark .our-services .services .right .box h4 {
+    color: white;
+}
+body.dark .why-choose-us {
+    background-image: url(../imgs/Frame\ 82.png);
+    background-color: #061122;
+}
+body.dark .why-choose-us .why-us h2 {
+    color: white;
+}
+body.dark .why-choose-us .why-us .top p {
+    color: #aeb8c7;
+}
+body.dark .portfolio {
+    background-color: #121212;
+}
+body.dark .portfolio h2 {
+    color: white;
+}
+body.dark .portfolio h2::before {
+    background-color: black;
+}
+body.dark .portfolio .content .fillter-choice h3 {
+    color: white;
+}
+body.dark .portfolio .content .fillter-choice h3.active,
+body.dark .portfolio .content .fillter-choice h3:hover {
+    color: var(--main-color);
+}
+body.dark .portfolio .content .images-box {
+    background-color: #1f1d29;
+    border-color: #3d3d3d;
+}
+body.dark .why-choose-us .bottom .box {
+    background-color: #273044c4;
+    border-color: #9491917a;
+    box-shadow: unset;
+}
+body.dark .why-choose-us .bottom .box:hover {
+    box-shadow: unset;
+}
+body.dark .why-choose-us .bottom .box h3 {
+    color: white;
+}
+body.dark .why-choose-us .bottom .box p {
+    color: #aeb8c7;
+}
+body.dark .testimonials {
+    background-image: url(../imgs/Frame\ 83.png);
+    background-color: #121721;
+}
+body.dark .testimonials .container h2 {
+    color: white;
+}
+body.dark .testimonials .container h2:hover {
+    color: var(--main-color);
+}
+body.dark .testimonials .test-box .box {
+    outline-color: #7c787817;
+    background: #2b2b2b73;
+}
+body.dark .testimonials .test-box .box h3 {
+    color: white;
+}
+body.dark .testimonials .test-box .box p {
+    color: #aeb8c7;
+}
+body.dark .testimonials .test-box .box:hover {
+    background-color: #17191e;
+}
+body.dark .contact-us,
+body.dark footer {
+    background-color: #171e2c;
+}
+body.dark .contact-us .contact-frame .contact-form {
+    background: #273044c4;
+}
+body.dark .contact-us .contact-frame .contact-form p {
+    color: #aeb8c7;
+}
+body.dark .contact-us .contact-form .address form label {
+    color: white;
+}
+body.dark .contact-us .contact-form .address form input, 
+body.dark .contact-us .contact-form .address form textarea {
+    background-color: #273044;
+    border-color: #8585857a;
+    color: white;
+}
+body.dark .contact-us .contact-form .address form input::placeholder, 
+body.dark .contact-us .contact-form .address form textarea::placeholder {
+    color: white;
+}
+body.dark footer h2 {
+    color: #aeb8c7;
+}
+body.dark footer {
+    border-top-color: #4c4c4c;
+}
+/* *** End Web Theme */
+
+/* Start Settings Page */
+
+/* Start Animation KeyFrames */
+@property --angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes glowing-border {
+    from {
+        --angle: 0deg;
+    }
+    to {
+        --angle: 360deg;
+    }
+}
+/* End Animation KeyFrames */

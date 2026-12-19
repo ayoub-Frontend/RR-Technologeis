@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>RR Technologies</title>
+        <!-- Web Icon -->
+        <link class="icon-link" rel="icon" href="./imgs/header-icon-1.webp">
+        <!-- Render All Fonts Normalize -->
+        <link rel="stylesheet" href="./css/normalize.css">
+        <!-- Font Familly -->
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./css/all.min.css">
+        <!-- Css File -->
+        <link rel="stylesheet" href="./css/framework.css">
+        <link rel="stylesheet" href="./css/style.css">
+    </head>
+    <body>
+        <!-- Start Settings -->
+        <div class="settings-box p-fixed tra-3">
+            <div class="toggle-settings p-absolute bg-white p-8 curser-p tra-3">
+                <i class="fa-solid fa-gear fs-16 settings-icon"></i>
+            </div>
+            <div class="settings-container">
+                <!-- Color Option -->
+                <div class="option-box">
+                    <h2 class="m-0 fs-18">Accent Color</h2>
+                    <p class="fs-14 p-color">Tints Buttons and Highlights</p>
+                    <ul class="colors-list d-flex gap-10 m-0 p-0">
+                        <li class="border-r-half curser-p active" data-color="#5380EA"></li>
+                        <li class="border-r-half curser-p" data-color="#04724D"></li>
+                        <li class="border-r-half curser-p" data-color="#ff6545"></li>
+                        <li class="border-r-half curser-p" data-color="#d46fff"></li>
+                        <li class="border-r-half curser-p" data-color="#ff3bb5"></li>
+                        <li class="border-r-half curser-p" data-color="#ff8328"></li>
+                    </ul>
+                    <div class="def-btn">
+                        <button class="default-btn colors fs-14 curser-p tra-3">Default</button>
+                    </div>
+                </div>
+                <!-- Web Icon Option -->
+                <div class="option-box">
+                    <h2 class="m-0 fs-18">Web icon</h2>
+                    <p class="fs-14 p-color">How Pebble looks in your dock</p>
+                    <div class="web-icons d-flex align-center txt-center">
+                        <img class="curser-p bg-white tra-3 active" data-icon="header-icon-1.webp" src="./imgs/header-icon-1.webp" alt="">
+                        <img class="curser-p bg-white tra-3" data-icon="header-icon-2.webp" src="./imgs/header-icon-2.webp" alt="">
+                        <img class="curser-p bg-white tra-3" data-icon="header-icon-3.webp" src="./imgs/header-icon-3.webp" alt="">
+                        <img class="curser-p bg-white tra-3" data-icon="header-icon-4.webp" src="./imgs/header-icon-4.webp" alt="">
+                    </div>
+                    <div class="def-btn">
+                        <button class="default-btn icons fs-14 curser-p tra-3">Default</button>
+                    </div>
+                </div>
+                <!-- Dark & Light Theme -->
+                <div class="option-box">
+                    <fieldset class="p-0">
+                        <legend class="fs-18">Web Theme</legend>
+                        <p class="fs-14 p-color">Use a Beautifull Theme</p>
+                        <div class="appearance-modes d-flex gap-10">
+                            <label class="p-relative active" data-theme="light">
+                                <input type="radio" name="site-theme" value="light">
+                                <span>Light</span>
+                                <i class="fa-regular fa-sun"></i>
+                            </label>
+                            <label class="p-relative" data-theme="dark">
+                                <input  type="radio" name="site-theme" value="dark">
+                                <span>Dark</span>
+                                <i class="fa-solid fa-moon"></i>
+                            </label>
+                        </div>
+                    </fieldset>
+                </div>
+            </div>
+        </div>
+        <!-- Start Settings -->
+
+        <!-- Start Header Section -->
+        <div class="landing-page">
+            <div class="container">
+                <div class="header-area d-flex align-center space-between">
+                    <div class="logo">
+                        <a href="#" data-section=".landing-page"><img src="./imgs/header-icon-1.webp" alt=""></a>
+                    </div>
+                    <div class="links-container">
+                        <ul class="links d-flex fs-16">
+                            <li class="p-relative"><a class="c-black f-bold tra-3 p-relative" href="#" data-section=".about-us">About Us</a></li>
+                            <li class="p-relative"><a class="c-black f-bold tra-3 p-relative" href="#" data-section=".our-services">Our Services</a></li>
+                            <li class="p-relative"><a class="c-black f-bold tra-3 p-relative" href="#" data-section=".why-us">Why Us</a></li>
+                            <li class="p-relative"><a class="c-black f-bold tra-3 p-relative" href="#" data-section=".portfolio">Portfolio</a></li>
+                            <li class="p-relative"><a class="c-black f-bold tra-3 p-relative" href="#" data-section=".testimonials">Testimonials</a></li>
+                        </ul>
+                        <button class="toggle-menu">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                    <div class="contact-link">
+                        <button class="contacts bg-blue curser-p tra-3"><a class="c-white fs-14" href="#" data-section=".contact-us">Contact Us</a></button>
+                    </div>
+                </div>
+                <div class="introduction-text">
+                    <div class="content txt-center align-center d-flex">
+                        <img class="p-absolute" src="./imgs/landing-1.webp" alt="">
+                        <img class="p-absolute" src="./imgs/landing-2.webp" alt="">
+                        <div class="text top-half transform-y-half p-absolute">
+                            <h2 class="m-auto">Welcome to <span class="c-blue">RR</span> Technologies</h2>
+                            <p class="p-relative m-auto w-half fs-14 p-color">
+                                Are you facing difficulties with your website?
+                                Do you have a website but lack traffic?
+                                No need to worry.
+                            </p>
+                        </div>
+                        <div class="start-button p-absolute">
+                            <button class="get-started bg-black c-white curser-p fs-14 tra-3">Get Started</button>
+                        </div>
+                        <div class="mouse-icon">
+                            <img class="mouse" src="./imgs/mouse-icon.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Header Section -->
+
+        <!-- Start About us Section -->
+        <div class="about-us txt-center">
+            <div class="container">
+                <div class="top-content">
+                    <h4 class="fs-30 c-blue m-0">Thank you for your interest in us!</h2>
+                        <h2>Founded over 7 years ago, RR Technologies is now the main <span class="c-red">web design</span> and <span class="c-red">web development</span> agency in Bangladesh.</h2>
+                        <p class="p-color">
+                            Technology and business fused together can bear fruitful results talking in terms of business flourishment and success. And this is what exactly we aim to deliver to our esteemed clients, offering our mix of reliability, capability, and longevity to get your website blossoming. We at RR Technologies excel in the area of digital marketing, web software, web development, web designing, and other web solutions that you may consider availing for your website growth.
+                        </p>
+                </div>
+
+                <div class="bottom-content d-flex align-center gap-20">
+                    <div class="left p-relative">
+                        <p class="p-color">
+                            Are you facing difficulties with your website? Do you have a website but lack traffic? No need to worry. We at RR Technologies use our technological expertise amalgamated with our experience to scoop out the right potion of success for your firm. We are highly passionate about our work and leave no stones unturned to delight our customers with high-quality work and efficient project management that comes as a surprise bearing bounteous outcomes.
+                            Owing to the <span class="tra-3">years of expertise in web development and web designing,
+                            our in-house professionals have been highly successful in catering projects. May it be your small size or large-scale business; we excel in providing you with the best interactive surfaces.</span>
+                        </p>
+                        <button class="show-more">Show More</button>
+                    </div>
+                    <div class="right">
+                        <img src="./imgs/about-1.webp" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End About us Section -->
+
+        <!-- Start Information Section -->
+        <div class="information">
+            <div class="container">
+                <div class="infos d-flex align-center txt-center">
+                    <!-- First Box Info -->
+                    <div class="box d-flex align-center">
+                        <img src="./imgs/services-1.webp" alt="">
+                        <h4 class="fs-18 mb-12">Projects</h4>
+                        <span class="fs-14 p-color f-bold">65+</span>
+                    </div>
+                    <!-- Second Box Info -->
+                    <div class="box d-flex align-center">
+                        <img src="./imgs/services-2.webp" alt="">
+                        <h4 class="fs-18 mb-12">Clients</h4>
+                        <span class="fs-14 p-color f-bold">30+</span>
+                    </div>
+                    <!-- Third Box Info -->
+                    <div class="box d-flex align-center">
+                        <img src="./imgs/services-3.webp" alt="">
+                        <h4 class="fs-18 mb-12">Experience</h4>
+                        <span class="fs-14 p-color f-bold">7 Years+</span>
+                    </div>
+                    <!-- Fourth Box Info -->
+                    <div class="box d-flex align-center">
+                        <img src="./imgs/services-4.webp" alt="">
+                        <h4 class="fs-18 mb-12">Company</h4>
+                        <span class="fs-14 p-color f-bold">15+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Information Section -->
+
+        <!-- Start Our Services Section -->
+        <div class="our-services p-relative">
+            <div class="container">
+                <div class="services d-flex gap-20">
+                    <div class="left">
+                        <h4 class="fs-16 c-blue m-0">Services we offer</h4>
+                        <h2 class="mt-15 fs-30">We believe in true partnership and thus get our <span class="c-red">customers</span> a bang for their bucks. There are various areas in which we function, here are a few of them:</h2>
+                    </div>
+                    <div class="right">
+                        <div class="box tra-3 curser-p p-relative bg-white">
+                            <i class="fa-solid fa-palette fs-20 mt-10"></i>
+                            <h4 class="mt-10">Web Design & Web Development</h4>
+                        </div>
+                        <div class="box tra-3 curser-p p-relative bg-white">
+                            <i class="fa-solid fa-cart-shopping fs-20 mt-10"></i>
+                            <h4 class="mt-10">E-commerce Solutions</h4>
+                        </div>
+                        <div class="box tra-3 curser-p p-relative bg-white">
+                            <i class="fa-solid fa-table fs-20 mt-10"></i>
+                            <h4 class="mt-10">Customized application development</h4>
+                        </div>
+                        <div class="box tra-3 curser-p p-relative bg-white">
+                            <i class="fa-solid fa-magnifying-glass-chart fs-20 mt-10"></i>
+                            <h4 class="mt-10">Search Engine Optimization & Digital Marketing</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="circle-design p-absolute"></div>
+            <div class="circle-design p-absolute"></div>
+            <div class="circle-design p-absolute"></div>
+        </div>
+        <!-- End Our Services Section -->
+
+        <!-- Start Why Choose Us Section -->
+        <div class="why-choose-us">
+            <div class="container">
+                <div class="why-us">
+                    <div class="top txt-center">
+                        <h4 class="m-0 c-blue fs-16">Why Choose Us</h4>
+                        <h2 class="fs-30 f-bold"> for your web development needs?</h2>
+                        <p class="fs-16 p-color">
+                            We have passion and love for what we do& we don't believe in cutting corners and setting wrong expectations. We aim at improving with each passing day and showcase what we actually are in reality, and we do not pretend in any circumstances. There are multiple reasons that will make you fall for us for availing top-notch web development services. Here are a few of them
+                        </p>
+                    </div>
+                    <div class="bottom d-grid gap-20 align-center">
+                        <!-- First Box -->
+                        <div class="box txt-center tra-3 bg-white">
+                            <img src="./imgs/solutions-1.webp" alt="">
+                            <h3 class="fs-20">Experience</h3>
+                            <p class="fs-14 p-color m-0">
+                                Experience counts is a common saying, and hiring us means hiring professionals who have years of experience to add on to their kitty to get your projects falling at the right place. Also, we have a streamlined project management system to cater to your project requisites. Getting connected with us allows you to browse over a large talent pool who can get your task accomplished within fixed deadlines.
+                            </p>
+                        </div>
+                        <!-- Second Box -->
+                        <div class="box txt-center tra-3 bg-white">
+                            <img src="./imgs/solutions-2.webp" alt="">
+                            <h3 class="fs-20">Dedicated team</h3>
+                            <p class="fs-14 p-color m-0">
+                                Everyone has their own cup of tea to drink, and thus we do not mix up the different areas of functionality. We have dedicated teams for designing and graphics. While our web developers get the deigning part done, we have our own graphic designing team that handles all the quality imagery part for a successful website.
+                            </p>
+                        </div>
+                        <!-- Third Box -->
+                        <div class="box txt-center tra-3 bg-white">
+                            <img src="./imgs/solutions-3.webp" alt="">
+                            <h3 class="fs-20">Rapid turnaround time</h3>
+                            <p class="fs-14 p-color m-0">
+                                We aim at delivering quality work within fixed deadlines and thus are committed to delivering solutions when our clients need them without making them wait for it and extend beyond the fixed time frame. We chalk out our plans accordingly and also regularly update our clients regarding the progress to get what you desire. We give ears to your vision
+                            </p>
+                        </div>
+                        <!-- Fourth Box -->
+                        <div class="box txt-center tra-3 bg-white">
+                            <img src="./imgs/solutoins-4.webp" alt="">
+                            <h3 class="fs-20">Competitive pricing</h3>
+                            <p class="fs-14 p-color m-0">
+                                Pricing is one crucial factor that every business owner considers while hiring a web development company. We are the best in the market and offer competitive pricing to our clients meeting all the demands of the clients with higher levels of efficiency.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Why Choose Us Section -->
+
+        <!-- Start Portfolio Section -->
+        <div class="portfolio">
+            <div class="container">
+                <h2 class="fs-30 align-center w-fit m-auto p-relative">Our Portfolio</h2>
+                <div class="content d-flex gap-20">
+                    <div class="fillter-choice">
+                        <h3 data-name="all" class="filter-button p-relative curser-p tra-3 w-fit active">Show All</h3>
+                        <h3 data-name="ecommerce" class="filter-button p-relative curser-p tra-3 w-fit">Ecommerce Websites</h3>
+                        <h3 data-name="wordpress" class="filter-button p-relative curser-p tra-3 w-fit">Wordpress Websites</h3>
+                        <h3 data-name="logos" class="filter-button p-relative curser-p tra-3 w-fit">Logos Design</h3>
+                        <h3 data-name="designs" class="filter-button p-relative curser-p tra-3 w-fit">Graphics Design</h3>
+                    </div>
+                    <div class="images-box txt-center">
+                        <img data-name="ecommerce" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-1.webp" alt="Effotless Every Day Style">
+                        <img data-name="ecommerce" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-2.webp" alt="Furniture With a Soul, Crafted By Generations">
+                        <img data-name="ecommerce" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-3.webp" alt="Hear Every Detail, Feel Every Beat">
+                        <img data-name="ecommerce" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-4.webp" alt="Inteligent Roboties For The Feature Of Automation">
+                        <img data-name="ecommerce" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-5.webp" alt="Best T-Shirt For Your Summer">
+                        <img data-name="wordpress" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-6.webp" alt="Your Smile Matters Expert Dental Care a Bright Tomorrow">
+                        <img data-name="wordpress" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-7.webp" alt="Look Great From Any Angle">
+                        <img data-name="wordpress" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-8.webp" alt="A and A Lawn Services">
+                        <img data-name="wordpress" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-9.webp" alt="Traditional Food, Natural Goodness">
+                        <img data-name="wordpress" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-10.webp" alt="Venpromart, Pure Goodness From Nature">
+                        <img data-name="wordpress" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-11.webp" alt="Broking Down? Towin Aliso Biejo CA Start With One Call">
+                        <img data-name="logos" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-12.webp" alt="Wired Three Lizard Logos">
+                        <img data-name="logos" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-13.webp" alt="Logos & Marks Collection">
+                        <img data-name="logos" class="filterable-img tra-3 curser-p" src="./imgs/porfolio-14.webp" alt="Ship Logos Type">
+                        <img data-name="designs" class="filterable-img tra-3 curser-p" src="./imgs/portfolio-15.webp" alt="Moments For Moms">
+                        <img data-name="designs" class="filterable-img tra-3 curser-p" src="./imgs/portfolio-16.webp" alt="DarkBeat Designs">
+                        <img data-name="designs" class="filterable-img tra-3 curser-p" src="./imgs/portfolio-17.webp" alt="Forks & Fires Designs">
+                        <img data-name="designs" class="filterable-img tra-3 curser-p" src="./imgs/portfolio-18.webp" alt="Beehive Sports Designs">
+                        <img data-name="designs" class="filterable-img tra-3 curser-p" src="./imgs/portfolio-19.webp" alt="Flavors The Complete Designs">
+                        <img data-name="designs" class="filterable-img tra-3 curser-p" src="./imgs/portfolio-20.webp" alt="Wana Fastion Designs">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Portfolio Section -->
+
+        <!-- Start Testimonials Section -->
+        <div class="testimonials p-relative">
+            <div class="container">
+                <h2 class="fs-30 txt-center w-fit p-relative tra-3">Testimonials</h2>
+                <div class="test-box d-flex space-between gap-20">
+                    <div class="box tra-3">
+                        <div class="top d-flex align-center gap-10 fs-14">
+                            <img src="./imgs/testimonials-1.webp" alt="">
+                            <h3>Mr Smith</h3>
+                        </div>
+                        <div class="content">
+                            <p class="fs-14 p-color">
+                                RR Technologies is the key to the success of our brands. A solid team of strategic planners and brilliant creations enables them to provide world class service.”
+                            </p>
+                        </div>
+                    </div>
+                    <div class="box tra-3">
+                        <div class="top d-flex align-center gap-10 fs-14">
+                            <img src="./imgs/testimonials-2.webp" alt="">
+                            <h3>John Doe</h3>
+                        </div>
+                        <div class="content">
+                            <p class="fs-14 p-color">
+                                RR Technologies is the key to the success of our brands. A solid team of strategic planners and brilliant creations enables them to provide world class service.”
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Testimonials Section -->
+        
+        <!-- Start Contact Us Section -->
+        <div class="contact-us">
+            <div class="container">
+                <div class="contact-frame d-flex space-between gap-30 align-center">
+                    <div class="img-frame">
+                        <img src="./imgs/contact.webp" alt="">
+                    </div>
+                    <div class="contact-form bg-white">
+                        <h2 class="fs-30 c-blue m-0">Register interest</h2>
+                        <p class="fs-14 p-color">
+                            Use the form below to contact us. Please be as detailed and precise as possible. Include your industry and any specific requests. To help us get to know and serve you better, we thank you for first giving us a good description of who you are. You can also send an email, call us or send us a WhatsApp to make an appointment.
+                        </p>
+                        <div class="address">
+                            <form action="#" class="d-flex">
+                                <label class="fs-14 f-bold" for="">Name</label>
+                                <input class="tra-3" type="text" placeholder="Enter Your Name" required>
+                                <label class="fs-14 f-bold" for="">Company</label>
+                                <input class="tra-3" type="text" placeholder="Enter Your Company Name">
+                                <label class="fs-14 f-bold" for="">Email Address</label>
+                                <input class="tra-3" type="email" placeholder="Enter Your Email Address">
+                                <label class="fs-14 f-bold" for="">Message</label>
+                                <textarea class="tra-3" name="message" placeholder="Type Your Message..."></textarea>
+                            </form>
+                        </div>
+                        <div class="sub-btn mt-15 w-fit">
+                            <input class="bg-blue fs-14 c-white curser-p tra-3" type="submit" value="Send Data">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Contact Us Section -->
+
+        <!-- Start Footer Section -->
+        <footer>
+            <h2>@Copyright 2026 all right reserved by Aiche Ayoub</h2>
+        </footer>
+        <!-- End Footer Section -->
+        <script src="./js/master.js"></script>
+    </body>
+</html>
