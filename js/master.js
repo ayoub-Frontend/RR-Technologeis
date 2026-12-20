@@ -45,8 +45,8 @@ let main_icon = document.querySelector(".landing-page .header-area .logo a img")
 let icon_link = document.querySelector(".icon-link")
 web_icons.forEach(icon => {
     icon.addEventListener("click", (e) => {
-        main_icon.src = `../imgs/${e.target.dataset.icon}`
-        icon_link.href = `../imgs/${e.target.dataset.icon}`
+        main_icon.src = `./imgs/${e.target.dataset.icon}`
+        icon_link.href = `./imgs/${e.target.dataset.icon}`
         // LocalStorage 
         localStorage.setItem("web_icon_option", e.target.dataset.icon)
         handle_active_state(e)
@@ -316,8 +316,8 @@ if (main_color !== null) {
 // *** Start Web Icon Option Box
 const main_web_icon = localStorage.getItem("web_icon_option")
 if (main_web_icon !== null) {
-    main_icon.src = `../imgs/${main_web_icon}`
-    icon_link.href = `../imgs/${main_web_icon}`
+    main_icon.src = `./imgs/${main_web_icon}`
+    icon_link.href = `./imgs/${main_web_icon}`
 
     // Remove Class Active From All Childreen
     web_icons.forEach(icon => {
